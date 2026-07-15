@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions & ideas
+    url: https://github.com/giosci1994
+    about: For general questions, please use the repository's Discussions (where enabled) instead of an issue.
